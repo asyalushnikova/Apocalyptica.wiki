@@ -1,1 +1,0 @@
-~Asya Lushnikova~ 2016
